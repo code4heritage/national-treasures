@@ -16,8 +16,8 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-12-21",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-28",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月28日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
@@ -96,9 +96,9 @@
     "longitude": 304,
     "storage_facility": 1,
     "owner": 303,
-    "owner_type": 59,
+    "owner_type": 64,
     "custodian": 20,
-    "description": 141,
+    "description": 139,
     "detailed_description": 268,
     "annexes": 117,
     "has_attachment": 304,
@@ -176,11 +176,11 @@
       "重要文化財のうち極めて優秀で，かつ，文化史的意義の特に深いもの": 3
     },
     "owner_type": {
-      "寺院": 24,
-      "神社": 16,
+      "寺院": 26,
+      "神社": 18,
       "市区町村": 14,
-      "法人": 3,
-      "国": 2
+      "国": 3,
+      "法人": 3
     },
     "designation_kind": {
       "指定": 304
